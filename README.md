@@ -84,10 +84,8 @@ The following images illustrate fabricated ductwork components and dimensional i
 - Assembly Modeling
 - Manufacturing Considerations
 
-## Author
+#### Author
 
-**Kevin Vargas García**  
-Mechanical Engineer  
-Certified SolidWorks Professional — Sheet Metal (CSWP-SM)
+**Kevin Vargas** | Mechanical Engineer
 
-[LinkedIn](https://www.linkedin.com/in/kevin-vargas-mechanicalengineer/)
+[LinkedIn](https://www.linkedin.com/in/kevinvargasg/)
